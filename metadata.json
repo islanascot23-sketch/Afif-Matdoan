@@ -1,0 +1,6 @@
+{
+  "name": "SiSurat — Kemenhaj Kota Ambon",
+  "description": "Sistem Agenda, Penomoran, Generator Draft & Arsip Surat Otomatis Kantor Kementerian Haji dan Umrah Kota Ambon (2026–2035).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
